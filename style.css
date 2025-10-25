@@ -1,0 +1,153 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+header{
+    background-color: rgb(1, 1, 219);
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 180px;
+}
+.logo{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    font-weight:800;
+    font-size: 1.9em;
+}
+.navig a {
+    text-decoration: none;
+    font-size: 1.1em;
+    color: rgb(255, 255, 255);
+    font-weight: 500;
+    padding-left: 30px;
+}
+.navig a:hover {
+    color: rgb(255, 255, 255);
+
+}
+section{
+    padding: 100px 200px;
+
+}
+.main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex ;
+    align-items: center;
+    background: url(bkr.jpg) no-repeat ;
+    background-size: cover;
+    
+}
+.main h2 {
+    color: white;
+   font-size: 1.4em;
+ 
+}
+.main h2 span {
+    display: inline-block;
+    margin-top:14px ;
+    margin-bottom: 14px;
+    color: blue ;
+    font-size : 1.9em;
+}
+.main h3{
+    color: white;
+    font-size: 1.7em;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+.main-btn  {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(11, 11, 181);
+    font-size: 1.1em;
+    padding: 0.9375em 2.1875em;
+    letter-spacing: 1px;
+    border-radius: 20px;
+    margin-bottom: 40px ;
+    transition: 0.7s ease;
+}
+.main-btn:hover{
+    background-color: rgb(91, 91, 247) ;
+    transform: scale(1.1);
+}
+.soc-icones a {
+    color: white;
+    font-size:1.7em ;
+    padding-right:30px ;
+
+}
+.title{
+    display: flex;
+    justify-content: center;
+    color: blue;
+    font-size: 2.3em;
+    margin-bottom: 5px;
+    
+}
+.content{
+
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+   
+
+}
+.card{
+    background-color: rgb(255, 255, 255);
+    width: 21.25em;
+    box-shadow: 0 5px 40px rgba(1 1 1 / 30%);
+    border-radius: 15px;
+    padding: 25px;
+    margin-right: 32px;
+    transition: 0.7s ease;
+    margin-top: 15px;
+
+}
+.card:hover{
+     transform: scale(1.1);
+  
+}
+.icon {
+    color: blue;
+    font-size: 8em;
+    text-align: center;
+}
+.info{
+   text-align: center;
+  
+}
+
+
+
+
+.info h3 {
+    color: blue;
+    font-size: 1.8em;
+    margin: 15px;
+}
+.info p {
+    font-size: 1.2em;
+
+}
+.contact .icon {
+    font-size: 4.5em;
+    
+
+}
+.contact .info h3{
+    color: blue
+
+}
+.contact .info p {
+    font-size: 1.7em;
+}
